@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:context="http://www.springframework.org/schema/context"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd
+    http://www.springframework.org/schema/context http://www.springframework.org/schema/context/spring-context.xsd">
+
+	<!-- <bean class="spring_iocp.a.Employee" id="emp" scope="prototype"> <property 
+		name="id" value="1"></property> <property name="name" value="abc"></property> 
+		</bean> <bean class="spring_iocp.a.Employee" id="emp1" scope="singleton"> 
+		<property name="id" value="2"></property> <property name="name" value="def"></property> 
+		</bean> -->
+
+	<!-- <bean class="spring_iocp.a.Employee" id="emp3"> <constructor-arg index="0" 
+		value="3"></constructor-arg> <constructor-arg index="1" value="pqr"></constructor-arg> 
+		</bean> -->
+
+	<bean class="spring_iocp.b.Airtel" id="a">
+	</bean>
+
+	<bean class="spring_iocp.b.Jio" id="j">
+	</bean>
+
+	<bean class="spring_iocp.b.Mobile" id="m">
+		<!-- <property name="airtel" ref="a"></property> -->
+		<constructor-arg name="airtel" ref="a"></constructor-arg>
+	</bean>
+</beans>
+
+
+
+
+
+
+
